@@ -9,7 +9,7 @@
 
 ## 简介
 
-KLineAPI 提供 A 股实时行情 RESTful API 服务，覆盖实时报价、五档盘口、分时 K 线、集合竞价、涨停监控、市场排行等核心场景。所有数据来自腾讯行情 + 新浪财经 + Baostock 多源聚合，毫秒级响应。
+KLineAPI 提供 A 股实时行情 RESTful API 服务，覆盖实时报价、五档盘口、分时 K 线、集合竞价、涨停监控、市场排行等核心场景。毫秒级响应，稳定可靠。
 
 适合量化交易、自动化策略、行情监控、Web/移动端展示等场景。
 
@@ -254,14 +254,6 @@ fetch(`https://klineapi.com/v1/quote?code=600519&key=${API_KEY}`)
 | 专属支持 | ❌ | ❌ | ✅ |
 
 [立即升级 →](https://klineapi.com/dashboard)
-
----
-
-## 技术栈
-
-- **框架**: FastAPI (Python)
-- **数据源**: 腾讯行情 + 新浪财经 + Baostock
-- **部署**: Nginx + SSL + systemd
 
 ---
 
